@@ -1,5 +1,8 @@
 # Suci Home
 
+![Project showcase: Suci Home](docs/portfolio-cover.svg)
+
+
 Full-stack service-booking application for home-cleaning workflows, with a customer interface, booking and tracking pages, cleaner workflows and admin operations.
 
 ## What this project demonstrates
